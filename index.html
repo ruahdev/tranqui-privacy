@@ -77,18 +77,26 @@
       letter-spacing: 0.8px;
     }
 
+    h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 18px;
+      margin-bottom: 8px;
+    }
+
     p {
       font-size: 15px;
       color: var(--text);
       margin-bottom: 12px;
     }
 
-    ul {
+    ul, ol {
       padding-left: 20px;
       margin-bottom: 12px;
     }
 
-    ul li {
+    ul li, ol li {
       font-size: 15px;
       color: var(--text);
       margin-bottom: 6px;
@@ -132,7 +140,7 @@
 
     <h1>Política de Privacidad</h1>
     <p class="meta">
-      Última actualización: octubre de 2026 &nbsp;·&nbsp;
+      Última actualización: diciembre de 2026 &nbsp;·&nbsp;
       Desarrollador: Diego A. Ortiz &nbsp;·&nbsp;
       Contacto: <a href="mailto:ruahdev@gmail.com">ruahdev@gmail.com</a>
     </p>
@@ -141,25 +149,29 @@
     <p>Tranqui es una aplicación móvil de entrenamiento deportivo asistida por inteligencia artificial. No somos una aplicación médica, no proporcionamos diagnósticos clínicos y no reemplazamos la opinión de un profesional de la salud.</p>
 
     <h2>2. Qué información recopilamos</h2>
+    <p><strong>Datos de tu cuenta.</strong> Inicias sesión con tu cuenta de Google. Recibimos un identificador de usuario y los datos básicos de tu cuenta de Google (nombre y correo electrónico) a través de Firebase Authentication.</p>
+    <p><strong>Datos que tú nos proporcionas:</strong></p>
     <ul>
       <li><strong>Datos de perfil:</strong> nombre, edad, sexo, disciplina deportiva, objetivo y frecuencia de entrenamientos.</li>
       <li><strong>Datos de entrenamiento:</strong> días programados, duración, tipo de sesión y descripción.</li>
-      <li><strong>Feedback de sesiones:</strong> esfuerzo percibido, distancia, tiempo real y frecuencia cardíaca.</li>
+      <li><strong>Feedback de sesiones:</strong> esfuerzo percibido, distancia, tiempo real, ritmo y frecuencia cardíaca.</li>
       <li><strong>Historial de conversaciones</strong> con Kami, el asistente de IA.</li>
-      <li><strong>Estado de suscripción</strong> (gratuito o MUY Tranqui).</li>
     </ul>
+    <p><strong>Datos de suscripción.</strong> Si contratas MUY tranqui, el pago lo procesan Apple (App Store) o Google (Google Play). Nosotros no recibimos ni almacenamos los datos de tu tarjeta ni de tu método de pago. Solo conocemos si tu suscripción está activa, a través de RevenueCat.</p>
 
     <h2>3. Cómo usamos tu información</h2>
-    <p>Usamos tu información exclusivamente para personalizar tus planes de entrenamiento, mostrar tu progreso dentro de la app y gestionar tu suscripción. No vendemos tu información ni la usamos para publicidad externa.</p>
+    <p>Usamos tu información exclusivamente para iniciar y mantener tu sesión, personalizar tus planes de entrenamiento, mostrar tu progreso dentro de la app y gestionar tu acceso a las funciones gratuitas y premium. No vendemos tu información ni la usamos para publicidad personalizada.</p>
 
-    <h2>4. Dónde se almacena</h2>
-    <p>Actualmente toda la información se almacena localmente en tu dispositivo. En versiones futuras podrá almacenarse en la nube para sincronización entre dispositivos.</p>
-    <p>Servicios de terceros que procesamos datos:</p>
+    <h2>4. Dónde se almacena y con quién se comparte</h2>
+    <p>Tu perfil, tus planes de entrenamiento, tu progreso y el historial de tus conversaciones con Kami se guardan localmente en tu dispositivo.</p>
+    <p>Servicios de terceros que procesan datos:</p>
     <ul>
       <li><strong>Firebase (Google):</strong> autenticación de usuarios.</li>
-      <li><strong>Google Gemini:</strong> procesamiento de mensajes del asistente IA.</li>
-      <li><strong>RevenueCat:</strong> gestión de suscripciones y compras in-app.</li>
+      <li><strong>Google Gemini (a través de Firebase AI Logic):</strong> cuando conversas con Kami, el contenido de tus mensajes y la información de tu perfil y de tu plan necesaria para responder se envían a los servidores de Google para generar la respuesta. Google los procesa según sus propias políticas de privacidad.</li>
+      <li><strong>RevenueCat:</strong> gestión de suscripciones. Recibe un identificador de usuario y el estado de tus compras.</li>
+      <li><strong>Apple App Store y Google Play:</strong> procesamiento de pagos y gestión de tu suscripción.</li>
     </ul>
+    <p>Tu información no se comparte con ningún otro tercero.</p>
 
     <h2>5. Lo que Tranqui no es</h2>
     <ul>
@@ -170,15 +182,39 @@
     </ul>
 
     <h2>6. Tus derechos</h2>
-    <p>Tienes derecho a acceder, corregir o eliminar tus datos en cualquier momento. Para hacerlo escríbenos a <a href="mailto:ruahdev@gmail.com" style="color: #7AE36E;">ruahdev@gmail.com</a> y atenderemos tu solicitud en un plazo máximo de 30 días.</p>
+    <p>Tienes derecho a acceder, corregir o eliminar tus datos en cualquier momento. Puedes eliminar tu cuenta y tus datos tú mismo desde la app (ver la sección 7). Para ejercer cualquiera de estos derechos también puedes escribirnos a <a href="mailto:ruahdev@gmail.com" style="color: #7AE36E;">ruahdev@gmail.com</a> y atenderemos tu solicitud en un plazo máximo de 30 días.</p>
 
-    <h2>7. Menores de edad</h2>
+    <h2 id="eliminar-cuenta">7. Cómo eliminar tu cuenta y tus datos</h2>
+    <h3>Desde la app (recomendado)</h3>
+    <ol>
+      <li>Abre Tranqui y entra al menú lateral.</li>
+      <li>En la sección <strong>Cuenta</strong>, toca <strong>Eliminar cuenta</strong>.</li>
+      <li>Confirma. Si se te pide, vuelve a iniciar sesión con Google para verificar que eres tú.</li>
+    </ol>
+
+    <h3>Qué se elimina</h3>
+    <ul>
+      <li>Tu cuenta de Tranqui (Firebase Authentication).</li>
+      <li>Todos los datos guardados en tu dispositivo: perfil, planes, progreso y conversaciones con Kami.</li>
+    </ul>
+
+    <h3>Qué no se elimina automáticamente</h3>
+    <ul>
+      <li><strong>Tu suscripción.</strong> Eliminar la cuenta no cancela una suscripción activa. Debes cancelarla tú desde tu cuenta de Apple (Ajustes → tu nombre → Suscripciones) o desde Google Play (Pagos y suscripciones → Suscripciones).</li>
+      <li>Los registros que mantienen Apple, Google y RevenueCat sobre tus compras, que se rigen por sus propias políticas.</li>
+      <li>Los mensajes que ya fueron procesados por Google Gemini, que se rigen por la política de Google.</li>
+    </ul>
+
+    <h3>Si no puedes acceder a la app</h3>
+    <p>Escribe a <a href="mailto:ruahdev@gmail.com?subject=Eliminar%20cuenta%20Tranqui" style="color: #7AE36E;">ruahdev@gmail.com</a> desde el correo de tu cuenta de Google con el asunto "Eliminar cuenta Tranqui" y eliminaremos tu cuenta en un plazo máximo de 30 días.</p>
+
+    <h2>8. Menores de edad</h2>
     <p>Tranqui no está dirigida a menores de 13 años. Si eres padre o tutor y crees que tu hijo ha proporcionado información personal, contáctanos para eliminarla.</p>
 
-    <h2>8. Cambios a esta política</h2>
+    <h2>9. Cambios a esta política</h2>
     <p>Podemos actualizar esta política ocasionalmente. Te notificaremos dentro de la app cuando haya cambios relevantes. La fecha de "última actualización" al inicio de esta página siempre reflejará la versión vigente.</p>
 
-    <h2>9. Contacto</h2>
+    <h2>10. Contacto</h2>
     <p>Para cualquier pregunta sobre esta política escríbenos a <a href="mailto:ruahdev@gmail.com" style="color: #7AE36E;">ruahdev@gmail.com</a>.</p>
 
     <div class="disclaimer">
